@@ -39,3 +39,6 @@ HTML, CSS, JavaScript, [Apache / Nginx], Git y GitHub.
 ## Autor
 Pedro Lara Abad · 24003897 · UVEG
 Programa de Estudios: Ingeniería en Desarrollo de Software
+
+La configuración del Virtual Host se incluye en `config/apache-vhost.conf`.
+
