@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HidroLarez · Calculadora y fundamentos de hidráulica</title>
+<meta name="description" content="HidroLarez: ejercicios y fundamentos de hidráulica (fluidos, hidrostática, orificios, vertedores, tuberías y canales) con cálculo en unidades del SI. Por Pedro Lara.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3C10 12 7 16 7 20a9 9 0 0018 0c0-4-3-8-9-17z' fill='%230b5d8a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inicio"><svg viewBox="0 0 32 32" width="26" height="26"><path d="M16 3C10 12 7 16 7 20a9 9 0 0018 0c0-4-3-8-9-17z" fill="#0b5d8a"/><path d="M4 28h24" stroke="#7a5638" stroke-width="3" stroke-linecap="round"/></svg><span>Hidro<b>Larez</b></span></a>
+  <nav>
+    <a href="#temas">Temas</a><a href="#acerca">Acerca de</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="wrap">
+    <p class="kicker">Hidráulica · académico y práctico</p>
+    <h1>Calcula, entiende y verifica<br>problemas de hidráulica.</h1>
+    <p class="lead">Cada subtema muestra el fundamento, un esquema de dónde va cada dato, y resuelve <b>cualquier incógnita</b> (despeja o itera) en unidades del Sistema Internacional, con conversión automática desde mm, cm, in, ft y más.</p>
+    <a class="btn" href="#temas">Ver temas</a>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z" fill="#f4efe8"/></svg>
+</section>
+
+<section id="temas" class="wrap sec">
+  <h2>Temas</h2>
+  <div id="grid" class="grid"></div>
+  <div id="sublist" class="sublist" hidden></div>
+</section>
+
+<section id="acerca" class="band">
+  <div class="wrap two">
+    <div><h2>Acerca de</h2>
+      <p><b>HidroLarez</b> es un proyecto personal de <b>Pedro Lara</b> para estudiar, practicar y aplicar la hidráulica con herramientas claras: cada cálculo explica su fundamento, de dónde sale la fórmula y cómo se usa, para poder verificarlo a mano.</p>
+      <p>El proyecto nace con la idea de crecer hacia el trabajo técnico profesional en proyectos de agua.</p></div>
+    <div class="note"><b>Nota académica.</b> Los resultados son una ayuda de cálculo basada en fórmulas clásicas (Bernoulli, Darcy-Weisbach, Manning, Hazen-Williams, etc.). Los coeficientes empíricos tienen rangos de validez: verifica siempre con tu normativa y criterio profesional.</div>
+  </div>
+</section>
+
+<section id="servicios" class="wrap sec">
+  <h2>Servicios</h2>
+  <div class="cards3">
+    <article><h3>Cálculo hidráulico</h3><p>Memorias de cálculo de tuberías, canales, vertedores, orificios y obras de toma.</p></article>
+    <article><h3>Diseño de redes de agua</h3><p>Dimensionamiento de líneas de conducción y distribución, pérdidas y verificación de velocidades.</p></article>
+    <article><h3>Asesoría técnica</h3><p>Revisión de criterios, apoyo en proyectos de riego y drenaje, y capacitación en hidráulica básica.</p></article>
+  </div>
+</section>
+
+<section id="contacto" class="band">
+  <div class="wrap two">
+    <div><h2>Contacto</h2>
+      <p>¿Tienes un proyecto o una duda? Escríbeme.</p>
+      <p><a href="mailto:larez.2027@gmail.com">larez.2027@gmail.com</a></p></div>
+    <form name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/gracias.html">
+      <input type="hidden" name="form-name" value="contacto">
+      <p hidden><label>No llenar <input name="bot-field"></label></p>
+      <label>Nombre<input name="nombre" required></label>
+      <label>Correo<input type="email" name="correo" required></label>
+      <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+      <button class="btn" type="submit">Enviar</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> HidroLarez · Pedro Lara · <a href="mailto:larez.2027@gmail.com">larez.2027@gmail.com</a></div></footer>
+
+<div id="modal" class="modal" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <button class="x" id="mx" aria-label="Cerrar">×</button>
+    <div id="mbody"></div>
+  </div>
+</div>
+
+<script src="js/engine.js"></script>
+<script src="js/geom.js"></script>
+<script src="js/calcs1.js"></script>
+<script src="js/calcs2.js"></script>
+<script src="js/calcs3.js"></script>
+<script src="js/diagrams.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
