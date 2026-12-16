@@ -56,12 +56,11 @@
     <div><h2>Contacto</h2>
       <p>¿Tienes un proyecto o una duda? Escríbeme.</p>
       <p><a href="mailto:larez.2027@gmail.com">larez.2027@gmail.com</a></p></div>
-    <form name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/gracias.html">
-      <input type="hidden" name="form-name" value="contacto">
-      <p hidden><label>No llenar <input name="bot-field"></label></p>
-      <label>Nombre<input name="nombre" required></label>
-      <label>Correo<input type="email" name="correo" required></label>
-      <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+    <form id="contacto-form" action="/contacto" method="POST">
+      <label>Nombre<input name="nombre" type="text" minlength="2" maxlength="100" autocomplete="name" required></label>
+      <label>Correo<input type="email" name="correo" maxlength="120" autocomplete="email" required></label>
+      <label>Teléfono (opcional)<input type="tel" name="telefono" maxlength="20" autocomplete="tel"></label>
+      <label>Mensaje<textarea name="mensaje" rows="4" minlength="5" maxlength="1000" required></textarea></label>
       <button class="btn" type="submit">Enviar</button>
     </form>
   </div>
